@@ -9,6 +9,7 @@
 | --- | --- | --- |
 | `dsh-panellist-collapse` | 左侧栏「全局面板」列表的展开/收起；折叠时只保留前 N 行（默认只留「插件」按钮），不影响皮肤动图 | [asdw159632/dsh-panellist-collapse](https://github.com/asdw159632/dsh-panellist-collapse) |
 | `dsh-git-plugin` | 可视化仓库的 Git 历史，并在 GUI 里做 add / commit / pull / push / merge | [asdw159632/dsh-git-plugin](https://github.com/asdw159632/dsh-git-plugin) |
+| `dsh-daynight-wallpaper` | 跟着真实时钟走的壁纸：日转夜延时映射到当前时刻，破晓/正午/黄昏/星夜随一天推进；内置雪峰 / 东京两套取景，可加蒙皮，皮肤不兼容时可一键让位 | [asdw159632/dsh-daynight-wallpaper](https://github.com/asdw159632/dsh-daynight-wallpaper) |
 
 ## 克隆
 
@@ -45,7 +46,8 @@ plugin_manager remove_bundle target="<插件包名>"
 DSH-plugin/
 └── plugins/
     ├── dsh-panellist-collapse/   # submodule → 独立仓库
-    └── dsh-git-plugin/           # submodule → 独立仓库
+    ├── dsh-git-plugin/           # submodule → 独立仓库
+    └── dsh-daynight-wallpaper/   # submodule → 独立仓库
 ```
 
 ## 许可
